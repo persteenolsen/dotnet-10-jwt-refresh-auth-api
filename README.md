@@ -4,7 +4,7 @@
 
 # Last Updated
 
-- 02-12-2026
+- 14-12-2026
 
 The Web API was made without the ASP.NET Core Identity using custom JWT middleware
 
